@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Admin</title>
+    <style>
+        /* Reset gaya bawaan browser */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(90deg, #6380E8 0%, #7B58B6 100%);
+            min-height: 100vh;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Kotak Login */
+        .card {
+            background: #ffffff;
+            width: 100%;
+            max-width: 380px;
+            padding: 35px 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        h2 {
+            text-align: center;
+            color: #222;
+            font-size: 28px;
+            font-weight: 600;
+            margin-bottom: 28px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            margin-bottom: 18px;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            font-size: 15px;
+            outline: none;
+        }
+
+        .form-control:focus {
+            border-color: #6380E8;
+            box-shadow: 0 0 0 2px rgba(99, 128, 232, 0.2);
+        }
+
+        /* Tombol Masuk */
+        .btn-primary {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(90deg, #6380E8 0%, #7B58B6 100%);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .btn-primary:hover {
+            opacity: 0.92;
+        }
+
+        /* Pesan notifikasi */
+        #pesan {
+            margin-top: 15px;
+            text-align: center;
+            padding: 8px;
+            border-radius: 6px;
+            font-size: 14px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h2>Login Admin</h2>
+    <input id="username" class="form-control" placeholder="Masukkan Username">
+    <input id="password" type="password" class="form-control" placeholder="Masukkan Password">
+    <button onclick="login()" class="btn-primary">Masuk</button>
+    <div id="pesan"></div>
+</div>
+
+<!-- Panggil file JavaScript -->
+<script src="js/login.js"></script>
+</body>
+</html>
